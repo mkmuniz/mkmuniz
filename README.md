@@ -21,8 +21,6 @@ those agents — very patiently — TO NOT BE PROLIX.
 
 <br>
 
-### ♪ ai
-
 [![Anthropic](https://img.shields.io/badge/claude-39C5BB?style=flat-square&logo=anthropic&logoColor=white)](#)
 [![Codex](https://img.shields.io/badge/codex-39C5BB?style=flat-square&logoColor=white)](#)
 [![Copilot](https://img.shields.io/badge/copilot-39C5BB?style=flat-square&logo=githubcopilot&logoColor=white)](#)
